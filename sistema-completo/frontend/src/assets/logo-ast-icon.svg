@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="AST ELETRONICA icon">
+  <defs>
+    <linearGradient id="gA" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#0ea5a4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded hexagon background -->
+  <g transform="translate(0,0)">
+    <polygon points="40,6 66,18 66,46 40,60 14,46 14,18" fill="url(#gA)"/>
+    <!-- circuit dots -->
+    <circle cx="34" cy="22" r="3" fill="#fff" opacity="0.95"/>
+    <circle cx="50" cy="36" r="2.5" fill="#fff" opacity="0.9"/>
+    <circle cx="36" cy="48" r="2.5" fill="#fff" opacity="0.9"/>
+    <path d="M36 25 L48 34" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M36 42 L44 46" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+</svg>

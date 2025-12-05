@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="AST favicon">
+  <defs>
+    <linearGradient id="fg" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#0ea5a4"/>
+    </linearGradient>
+  </defs>
+  <polygon points="40,6 66,18 66,46 40,60 14,46 14,18" fill="url(#fg)"/>
+  <circle cx="36" cy="22" r="3" fill="#fff" />
+</svg>

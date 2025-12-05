@@ -1,0 +1,7 @@
+.logo-horizontal { height:40px; }
+.logo-icon { height:44px; }
+.logo-colorful { height:40px; }
+.logo-mono { height:40px; filter: grayscale(100%) brightness(0.9); }
+
+/* utility for small/compact headers */
+.logo-compact { height:28px; }

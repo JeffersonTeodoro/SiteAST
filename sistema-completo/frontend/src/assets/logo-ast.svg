@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80" role="img" aria-label="AST ELETRONICA logo">
+  <defs>
+    <linearGradient id="gradA" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#0ea5a4"/>
+    </linearGradient>
+    <linearGradient id="gradB" x1="0" x2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <style>
+      .brand-title { font-family: Inter, Arial, sans-serif; font-weight:700; font-size:28px; fill:#0f172a }
+      .brand-sub { font-family: Inter, Arial, sans-serif; font-weight:600; font-size:12px; fill:#475569; letter-spacing:1px }
+    </style>
+  </defs>
+
+  <!-- Icon: hexagon with circuit motif -->
+  <g transform="translate(8,8)">
+    <polygon points="28,0 70,16 70,56 28,72 -14,56 -14,16" fill="url(#gradA)" rx="6"/>
+    <!-- circuit traces -->
+    <circle cx="36" cy="16" r="4" fill="#fff" opacity="0.95" />
+    <circle cx="60" cy="36" r="3" fill="#fff" opacity="0.9" />
+    <circle cx="40" cy="52" r="3" fill="#fff" opacity="0.9" />
+    <path d="M40 20 L58 32" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+    <path d="M40 44 L50 48" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+  </g>
+
+  <!-- Text -->
+  <g transform="translate(120,26)">
+    <text class="brand-title">AST</text>
+    <text class="brand-sub" y="24">ELETRONICA</text>
+  </g>
+
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="420" height="80" role="img" aria-label="AST ELETRONICA colorful logo">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#0ea5a4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- icon with warm gradient -->
+  <g transform="translate(8,8)">
+    <polygon points="28,0 66,16 66,56 28,72 -10,56 -10,16" fill="url(#g2)"/>
+    <circle cx="34" cy="22" r="3" fill="url(#g1)" />
+    <circle cx="58" cy="36" r="2.5" fill="#fff" />
+    <path d="M36 24 L56 34" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <!-- text with colored 'AST' -->
+  <g transform="translate(120,26)">
+    <text x="0" y="0" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="url(#g1)">AST</text>
+    <text x="0" y="28" font-family="Inter, Arial, sans-serif" font-size="12" fill="#0f172a">ELETRONICA</text>
+  </g>
+</svg>
